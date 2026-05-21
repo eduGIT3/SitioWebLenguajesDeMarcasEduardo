@@ -1,0 +1,237 @@
+*{
+padding: 0px;
+margin: 0px;
+vertical-align: top;
+box-sizing: border-box;
+    
+}
+html{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image:url(../IMG/fondo2.png);
+    background-size: 100% 100%;
+}
+
+body{
+    background-color: rgba(0, 0, 0, 0.512);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 80px auto 1fr 60px;
+   min-height: 750px;
+   row-gap: 40px;
+   width: 90%;
+   border-radius: 20px;
+   color: white;
+    font-family: "Oswald", sans-serif;
+   
+}
+
+header{
+font-family: "DM Sans", sans-serif;
+grid-row: 1/2;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center ;
+border-radius: 20px ;
+color: white;
+font-size: 1.5rem;
+}
+h2{
+    font-family: "DM Sans", sans-serif;
+}
+aside{
+   
+     grid-row: 2/3;
+     display: flex;
+     flex-direction: center;
+     justify-content: center;
+     align-items: center;
+}
+
+aside div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.boton{
+    display: none;
+    
+
+}
+aside button{
+width: 40px;
+height: 40px;
+}
+aside button img{
+    width: 100%;
+}
+aside ul li a{
+    
+    
+}
+aside ul li {
+   
+    list-style: none;
+  display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    ;
+    
+}
+
+
+aside ul li a{
+    text-align: left;
+    padding: 5px;
+    text-decoration: none;
+    color: white;
+    background-color: green;
+    border-radius: 10px;
+    width: 120px;
+    text-align: center;
+}
+aside ul li a:hover{
+    color: blue;
+    background-color: white;
+    transition: color 1s, background-color 1s;
+}
+
+main{
+    grid-row: 3/4;
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+ 
+    grid-template-rows: 150px 150px 1fr;
+}
+main h2{
+    padding: 10px;
+}
+main section:nth-child(1) h2{
+    
+    background-size: 150% 150%;
+    background-position: center;
+
+}
+
+.tabla {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+font-family: "DM Sans", sans-serif;
+}
+.tabla th, .tabla td {
+border: 1px solid #ddd;
+padding: 12px;
+text-align: left;
+}
+.tabla th {
+background-color: #333; 
+color: white;
+}
+
+main section:nth-child(1){
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-row: 1/2;
+    margin-left: 20px;
+
+}
+
+main section:nth-child(2){
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-row: 2/3;
+    margin-left: 15px;
+
+}
+
+main section:nth-child(2) ul{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+main section:nth-child(2) ul li{
+display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+main section:nth-child(3){
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   margin-left: 15px;
+    grid-row: 3/4;
+
+}
+main section:nth-child(3) h2{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main section:nth-child(3) ul{
+   padding: 5px; 
+}
+main section:nth-child(3) ul li{
+    margin-left: 30px;
+    padding: 5px;
+}
+
+footer{
+    background-color: rgba(255, 0, 0, 0.382);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main td:hover{
+    background-color: lightblue;
+    color: black;
+    transition: background-color 1s, color  1s;
+}
+
+main th:hover{
+    background-color: blue;
+    transition: background-color 1s;
+}
+
+
+
+
+
+@keyframes aparecerSubiendo {
+    from {
+        opacity: 0;
+        transform: translateY(30px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    
+    }
+}
+
+main section {
+    animation: aparecerSubiendo 1.2s ease-out;
+}
+
+
